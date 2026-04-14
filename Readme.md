@@ -7,9 +7,9 @@
 
 
 
-- 🔭 I’m currently working on **Hire-Sense** (a job portal with ML-powered recommendations)
+- 🔭 I’m currently working on **Hire-Sense** (a job portal  )
 
-- 🌱 I’m currently learning **AI, ML & Advanced System Design**
+- 🌱 I’m currently learning ** System Design**
 
 - 💬 Ask me about **MERN Stack, Full Stack Development, and DSA**
 
