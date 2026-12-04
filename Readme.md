@@ -7,11 +7,11 @@
 
 
 
-- 🔭 I’m currently working on **Hire-Sense** (a job portal  )
+- 🔭 I’m currently working on **My AIML skill**  
 
 - 🌱 I’m currently learning ** System Design**
 
-- 💬 Ask me about **MERN Stack, Full Stack Development, and DSA**
+- 💬 Ask me about **MERN Stack, Full Stack Development, and DSA, and AIML,GenAI**
 
 - 📫 How to reach me **pandasipra300@gmail.com**
 
